@@ -1,0 +1,33 @@
+* {
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+
+body {
+    height: 100vh;
+    background-color: antiquewhite;
+
+}
+
+
+form {
+    max-width: 800px;
+    display: flex;
+    justify-content: space-around;
+    align-items: baseline;
+}
+
+.input {
+    width: 60%;
+    padding: 8px;
+}
+.input:focus{
+    border: outset;
+}
+.lista {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
