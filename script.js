@@ -16,7 +16,7 @@ const dibujarElementos = (pelicula) => {
     let botonEliminar = document.createElement('button')
     botonEliminar.setAttribute('class', 'eliminar btn btn-primary mt-3')
     botonVotar.setAttribute('class', 'votar btn btn-primary mt-3')
-    divPelicula.className = 'mt-2 m-b2 d-flex justify-content-around flex-column'
+    divPelicula.className = 'mt-2 m-b2 d-flex justify-content-around flex-column card p-5 w-75 bg-secondary'
     botonEliminar.textContent = 'Eliminar'
     botonVotar.textContent = 'Votar'
     botonVotar.setAttribute('id', pelicula.id)
@@ -56,6 +56,7 @@ const buscarLider = (pelicula) => {
     return peliculaLider
 }
 formulario.addEventListener('submit', (event) => {
+    event.preventDefault
     if (input.value != '') {
         if (peliculas.length > 0) {
             peliculas.push({ nombre: input.value, id: (peliculas[peliculas.length - 1].id) + 1, votos: 0 })
